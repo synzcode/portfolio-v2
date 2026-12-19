@@ -1,0 +1,84 @@
+@import '@fontsource-variable/inter/index.css';
+:root {
+  font-family: 'Inter Variable', sans-serif;
+  --paper: #101e2d;
+  --ink: #f6faff;
+  --muted: #bdccdb;
+  --line: #c6e5ff33;
+  --accent: #ffad62;
+  --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+  color: var(--ink);
+  --backdrop: #07121e;
+  background: var(--backdrop);
+  -webkit-font-smoothing: antialiased;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+p,
+ol,
+ul {
+  margin: 0;
+}
+ol,
+ul {
+  list-style: none;
+  padding: 0;
+}
+button,
+a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  text-decoration: none;
+  transition:
+    color 0.2s,
+    background-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.28s cubic-bezier(0.2, 0.85, 0.25, 1);
+}
+button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+svg {
+  width: 1.2em;
+  height: 1.2em;
+  flex: none;
+}
+.lucide {
+  stroke-width: 1.8;
+}
+img {
+  display: block;
+  pointer-events: none;
+}
+strong {
+  font-weight: 620;
+}
+::selection {
+  color: var(--paper);
+  background: var(--ink);
+}
+[data-motion='false'] *,
+[data-motion='false'] *::before,
+[data-motion='false'] *::after {
+  animation: none !important;
+  transition: none !important;
+}

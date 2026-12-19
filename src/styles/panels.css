@@ -1,0 +1,213 @@
+.jobs {
+  margin-top: 18px;
+}
+.jobs li {
+  gap: 15px;
+  min-height: 62px;
+  position: relative;
+}
+.jobs li + li {
+  border-top: 1px solid var(--line);
+}
+.jobs li > div {
+  flex: 1;
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto 1fr;
+  gap: 4px;
+}
+.jobs strong {
+  font-size: 16px;
+  letter-spacing: -0.35px;
+}
+.jobs li > div > span {
+  font-size: 17px;
+  color: var(--muted);
+  grid-row: 2;
+}
+.jobs small {
+  grid-column: 2;
+  grid-row: 1/3;
+  justify-self: end;
+  font-size: 13px;
+  font-weight: 490;
+  letter-spacing: -0.12px;
+}
+.company {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  background: var(--ink);
+  color: var(--paper);
+  border-radius: 10px;
+}
+.company svg {
+  width: 23px;
+  height: 23px;
+}
+.mark1 {
+  border-radius: 50%;
+}
+.loop {
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  border: 2px solid;
+  transform: rotate(40deg);
+  display: grid;
+  place-items: center;
+}
+.loop:after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  height: 23px;
+  border-radius: 50%;
+  border: 1.5px solid;
+}
+.surface {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.identity {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 164px;
+  font-weight: 760;
+  letter-spacing: -0.075em;
+  line-height: 1;
+  text-shadow:
+    0 3px 0 #99afbd,
+    0 8px 13px #0008;
+}
+.identity span {
+  margin-top: 26px;
+  font: 550 39px var(--mono);
+  text-transform: uppercase;
+  color: var(--accent);
+  letter-spacing: 0.15em;
+  text-shadow: 0 0 14px #ff6d3566;
+}
+.etch {
+  position: absolute;
+  pointer-events: none;
+  width: 38%;
+  height: 42%;
+  color: #fff2df;
+  stroke-width: 1.45;
+  transform: rotate(var(--facing, -45deg));
+  filter: drop-shadow(0 6px 6px #050c13);
+  opacity: var(--icon, 1);
+}
+.panel {
+  width: 81%;
+  opacity: var(--focus);
+}
+.panel h2 {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  font-size: 46px;
+  letter-spacing: -2px;
+  margin-bottom: 24px;
+}
+.panel h2 svg {
+  width: 36px;
+  height: 36px;
+  color: var(--accent);
+}
+.panel p {
+  font-size: 22px;
+  line-height: 1.5;
+  color: #d5e2ee;
+  text-wrap: pretty;
+}
+.actions {
+  gap: 14px;
+  margin-top: 26px;
+}
+.primary,
+.secondary {
+  height: 46px;
+  padding: 0 20px;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: 590;
+}
+.primary {
+  background: var(--accent);
+  color: #0b1522;
+}
+.secondary {
+  background: #172a3f;
+  border: 1px solid #ffffff52;
+}
+.primary:hover,
+.secondary:hover,
+.project:hover,
+.tools button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.16);
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 26px;
+}
+.project {
+  align-items: start;
+  flex-direction: column;
+  text-align: left;
+  position: relative;
+}
+.project img {
+  width: 100%;
+  border-radius: 6px;
+}
+.project span {
+  font-size: 15px;
+  color: var(--muted);
+}
+.project strong {
+  display: block;
+  margin-block: 4px;
+  font-size: 19px;
+  color: var(--ink);
+}
+.project svg {
+  position: absolute;
+  right: 0;
+  top: calc(100% - 45px);
+}
+.tools {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.tools button {
+  width: 100%;
+  height: 83px;
+  flex-direction: column;
+  background: #0d1929a8;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 520;
+}
+.tools button svg {
+  width: 30px;
+  height: 30px;
+}
+.panel .jobs li {
+  min-height: 73px;
+}
+.panel .jobs strong {
+  font-size: 20px;
+}
+.panel .jobs small,
+.panel .jobs li > div > span {
+  font-size: 17px;
+}
