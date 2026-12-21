@@ -5,12 +5,16 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "bento:serve": "npm run build && vite preview --host 127.0.0.1 --port 5194 --strictPort",
+    "refresh:github": "node scripts/refresh-github.mjs",
+    "test:visitors": "node --test server/visitors.test.mjs",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",
+    "@netlify/blobs": "^11.1.15",
     "gsap": "^3.15.1",
     "lucide-react": "^1.93.0",
     "react": "^19.3.1",
